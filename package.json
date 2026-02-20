@@ -17,7 +17,7 @@
 		"chalk-animation": "^2.0.3",
 		"figlet": "^1.5.2",
 		"inquirer": "^9.1.4",
-		"npm": "^9.1.2"
+		"npm": "^11.10.1"
 	},
 	"devDependencies": {
 		"@types/figlet": "^1.5.5",
